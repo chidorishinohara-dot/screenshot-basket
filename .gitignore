@@ -1,0 +1,30 @@
+# Local user preferences & runtime configs
+capture-shortcut.txt
+capture-mode.txt
+release/capture-shortcut.txt
+release/capture-mode.txt
+
+# Build outputs, legacy archives & shortcuts
+candidate/
+app/
+extension/
+*.zip
+*.lnk
+*.tmp
+*.log
+
+# Binaries are distributed via GitHub Releases, not tracked in Git
+release/ScreenshotBasket.exe
+release/README.md
+release/RESEARCH.md
+release/preview/
+release/screenshot-basket.ico
+
+# Internal notes, unused assets & icon drafts
+AGENTS.md
+RESEARCH.md
+package.json
+assets/
+preview/shortcut.png
+preview/icon-option-*.png
+preview/desktop-shortcut-icon.png
